@@ -444,7 +444,12 @@ details[open] summary{color:var(--ink);}
     <p style="margin:0;font-size:clamp(16px,3.2vw,24px);font-weight:600;color:#3d2c1f;letter-spacing:-0.03em">같은 사우나, 한쪽에만 발라 봤어요</p>
     <h2 style="font-family:var(--sans,'Noto Sans KR',sans-serif);font-weight:800;font-size:clamp(26px,5.4vw,42px);line-height:1.3;letter-spacing:-0.04em;color:#2b1d12;margin:8px 0 0">바른 쪽만 달라지는 온기</h2>
     <div style="max-width:640px;margin:28px auto 0">
-      <video class="anim" poster="anim-sweatcmp-poster.jpg" data-src="anim-sweatcmp.mp4" muted loop playsinline autoplay preload="none" aria-label="테르마셀을 안 바른 쪽과 바른 쪽 다리를 나란히 비교하는 연출 영상" style="width:100%;display:block;border-radius:14px;aspect-ratio:860/628;object-fit:cover;background:#8a6a4e"></video>
+      <div style="position:relative;border-radius:14px;overflow:hidden">
+        <video class="anim" poster="anim-sweatcmp-nt-poster.jpg" data-src="anim-sweatcmp-nt.mp4" muted loop playsinline autoplay preload="none" aria-label="테르마셀을 안 바른 쪽과 바른 쪽 다리를 나란히 비교하는 연출 영상" style="width:100%;display:block;aspect-ratio:860/488;object-fit:cover;background:#8a6a4e"></video>
+        <span style="position:absolute;left:4%;top:7%;background:rgba(43,26,14,.72);color:#fff;font-weight:700;font-size:clamp(12px,2.6vw,17px);padding:.4em 1em;border-radius:99px;border:1px solid rgba(255,255,255,.35)">안 바른 쪽</span>
+        <span style="position:absolute;right:4%;top:7%;background:rgba(43,26,14,.72);color:#fff;font-weight:700;font-size:clamp(12px,2.6vw,17px);padding:.4em 1em;border-radius:99px;border:1px solid rgba(255,255,255,.35)">THERMA SEL 바른 쪽</span>
+      </div>
+      <p style="margin:10px 0 0;font-size:12px;color:#9a7b55;text-align:left">*개인차가 있을 수 있습니다. 이해를 돕기 위한 연출 영상입니다.</p>
     </div>
   </section>
 
@@ -572,8 +577,11 @@ details[open] summary{color:var(--ink);}
     <p style="margin:0;font-size:clamp(16px,3.2vw,26px);font-weight:600;color:#3d2c1f">사우나 전 한 포에</p>
     <h2 style="font-family:var(--sans,'Noto Sans KR',sans-serif);font-weight:800;letter-spacing:-0.04em;color:#2b1d12;font-size:clamp(26px,5.6vw,46px);margin:8px 0 0">5가지 구성을 담았어요</h2>
     <p style="margin:18px 24px 0;font-size:clamp(14px,2.6vw,18px);line-height:1.7;color:#6b5646">열감, 스크럽, 향까지.<br>사우나 한 번에 필요한 것만 한 포에 넣었어요.</p>
-    <div style="position:relative;max-width:860px;margin:30px auto 0">
-      <video class="anim" poster="anim-layers-poster.jpg" data-src="anim-layers.mp4" muted loop playsinline autoplay preload="none" aria-label="핑크솔트, 엡섬솔트, 제올라이트, 글리세린 온감 베이스, 유칼립투스·편백 향 다섯 층이 차례로 쌓이는 3D 연출 영상" style="width:100%;max-width:520px;margin:0 auto;display:block;aspect-ratio:900/1124;object-fit:cover;background:#f4e8e1"></video>
+    <div class="ly-box" style="position:relative;max-width:520px;margin:30px auto 0;container-type:inline-size">
+      <video class="anim" poster="anim-layers-nt-poster.jpg" data-src="anim-layers-nt.mp4" muted loop playsinline autoplay preload="none" aria-label="핑크솔트, 엡섬솔트, 제올라이트, 글리세린 온감 베이스, 유칼립투스·편백 향 다섯 층이 차례로 쌓이는 3D 연출 영상" style="width:100%;display:block;aspect-ratio:900/1124;object-fit:cover;background:#f4e8e1"></video>
+      <span class="ly-lab" data-s="2.1" style="position:absolute;right:2.5%;top:13.9%;transform:translateY(-50%);background:#e08f7c;color:#fff;font-weight:700;font-size:clamp(10px,2.9cqw,16px);padding:.45em 1em;border-radius:99px;white-space:nowrap;box-shadow:0 3px 10px rgba(0,0,0,.12)">히말라야 핑크솔트</span><span class="ly-lab" data-s="1.65" style="position:absolute;right:2.5%;top:28.9%;transform:translateY(-50%);background:#a9a3c4;color:#fff;font-weight:700;font-size:clamp(10px,2.9cqw,16px);padding:.45em 1em;border-radius:99px;white-space:nowrap;box-shadow:0 3px 10px rgba(0,0,0,.12)">엡섬솔트</span><span class="ly-lab" data-s="1.2" style="position:absolute;right:2.5%;top:44.3%;transform:translateY(-50%);background:#d39550;color:#fff;font-weight:700;font-size:clamp(10px,2.9cqw,16px);padding:.45em 1em;border-radius:99px;white-space:nowrap;box-shadow:0 3px 10px rgba(0,0,0,.12)">제올라이트</span><span class="ly-lab" data-s="0.75" style="position:absolute;right:2.5%;top:57.6%;transform:translateY(-50%);background:#cf9d2f;color:#fff;font-weight:700;font-size:clamp(10px,2.9cqw,16px);padding:.45em 1em;border-radius:99px;white-space:nowrap;box-shadow:0 3px 10px rgba(0,0,0,.12)">글리세린 온감 베이스</span><span class="ly-lab" data-s="0.3" style="position:absolute;right:2.5%;top:72.7%;transform:translateY(-50%);background:#7a9f63;color:#fff;font-weight:700;font-size:clamp(10px,2.9cqw,16px);padding:.45em 1em;border-radius:99px;white-space:nowrap;box-shadow:0 3px 10px rgba(0,0,0,.12)">유칼립투스·편백 향</span>
+      <script>(function(){var box=document.currentScript.parentNode,v=box.querySelector('video'),ls=[].slice.call(box.querySelectorAll('.ly-lab'));function c(x){return Math.max(0,Math.min(1,x));}
+      (function tick(){var live=v.readyState>=2&&!v.paused;var t=v.currentTime;ls.forEach(function(l){var s=+l.dataset.s;var o=live?c((t-(s+.52))/.45)*(1-c((t-7.9)/.9)):1;l.style.opacity=o;l.style.transform='translateY(-50%) translateX('+((1-o)*14)+'px)';});requestAnimationFrame(tick);})();})();</script>
     </div>
     <p style="margin:8px 0 0;font-size:11px;color:#9a8f86;text-align:right;max-width:860px;margin:6px auto 0;padding:0 16px">*이해를 돕기 위한 3D 연출 영상입니다.</p>
   </section>
