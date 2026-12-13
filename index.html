@@ -632,50 +632,171 @@ details[open] summary{color:var(--ink);}
   </section><hr class="rule">
   <!-- pain points v2 (첨부 디자인 적용 2026-12-12) -->
 
-  <section class="sec" id="sec-pain">
+  <section class="ts-fixed" id="sec-pain" aria-labelledby="ts-title">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600&amp;family=Noto+Serif+KR:wght@500;600&amp;display=swap">
     <style>
-.pc2{position:relative;margin-top:30px;}
-.pc2-card{position:absolute;top:0;bottom:0;right:0;width:42%;background:#fcebe4;border:1.5px solid #e4b6a8;border-radius:20px;box-shadow:0 10px 24px rgba(184,118,108,.16);}
-.pc2-row{position:relative;z-index:1;display:grid;grid-template-columns:23% 35% 42%;}
-.pc2-row > div{min-width:0;}
-.pc2-k{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:22px 4px;border-bottom:1px solid var(--line);text-align:center;font-size:14.5px;font-weight:700;color:var(--ink);line-height:1.35;word-break:keep-all;}
-.pc2-k svg{width:27px;height:27px;stroke:var(--rose-ink);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
-.pc2-o{display:flex;align-items:center;gap:9px;padding:20px 12px 20px 6px;border-bottom:1px solid var(--line);font-size:14px;line-height:1.65;color:#6f655d;word-break:keep-all;}
-.pc2-o span{position:relative;display:block;padding-left:21px;}.pc2-o span:before{content:"\00D7";position:absolute;left:0;top:-1px;font-size:19px;line-height:1.3;color:#9b9088;}
-.pc2-n{position:relative;display:flex;flex-direction:column;justify-content:center;padding:20px 16px 20px 18px;}
-.pc2-n:after{content:"";position:absolute;left:18px;right:18px;bottom:0;border-bottom:1px solid #efcfc4;}
-.pc2-row:last-child .pc2-n:after{display:none;}
-.pc2-t{display:flex;align-items:flex-start;gap:9px;font-size:14.5px;font-weight:700;line-height:1.6;color:var(--ink);word-break:keep-all;}
-.pc2-t svg{flex:none;width:21px;height:21px;margin-top:2px;}
-.pc2-tag{align-self:flex-start;margin:8px 0 0 30px;padding:2px 13px;border:1px solid #dfa595;border-radius:999px;background:#fff7f3;color:var(--rose-ink);font-size:12px;font-weight:700;line-height:1.6;}
-.pc2-head .pc2-k,.pc2-head .pc2-o{border-bottom:1px solid var(--line);padding:26px 6px;justify-content:center;}
-.pc2-head .pc2-k{font-size:14px;font-weight:600;color:var(--ink-soft);}
-.pc2-head .pc2-o{font-size:17px;font-weight:700;color:var(--ink-soft);}
-
-.pc2-head .pc2-n{margin:-1.5px -1.5px 0;padding:26px 10px;border-radius:20px 20px 0 0;background:var(--rose-ink);color:#fff;font-size:22px;font-weight:800;text-align:center;letter-spacing:-.01em;}
-.pc2-head .pc2-n:after{display:none;}
-.pc2-note{display:flex;gap:10px;margin-top:26px;font-size:12.5px;color:var(--muted);line-height:1.75;}
-.pc2-note svg{flex:none;width:18px;height:18px;margin-top:2px;stroke:var(--rose-ink);fill:none;stroke-width:1.5;}
-@media (max-width:520px){.pc2{margin-left:-14px;margin-right:-14px;}.pc2-row{grid-template-columns:21% 36% 43%;}.pc2-card{width:43%;}.pc2-o{font-size:13.5px;padding-right:8px;}.pc2-t{font-size:14px;}.pc2-n{padding:18px 12px 18px 14px;}}@media (max-width:400px){.pc2-row{grid-template-columns:22% 35% 43%;}.pc2-card{width:43%;}.pc2-k{font-size:13px;}.pc2-o{font-size:13px;gap:6px;padding-right:8px;}.pc2-t{font-size:13.5px;gap:7px;}.pc2-n{padding:18px 11px 18px 12px;}.pc2-tag{margin-left:28px;font-size:11.5px;padding:2px 10px;}.pc2-head .pc2-n{font-size:19px;}.pc2-head .pc2-o{font-size:15px;}}
-    .pc2-plain .pc2-o span{padding-left:0;}.pc2-plain .pc2-o span:before{content:none;}.pc2-plain .pc2-head .pc2-n{font-size:19px;word-break:keep-all;}@media (max-width:400px){.pc2-plain .pc2-head .pc2-n{font-size:16px;}}
-    </style>
-    <div class="sec-head">
-      <div class="kicker">What we fixed</div>
-      <h2>사우나 다니는 분들이<br>불편해하던 것, 이렇게 바꿨어요</h2>
-      <p class="lead">소금 크림을 써 본 분들의 후기에서 가장 자주 나온 불편을 하나씩 짚었습니다.</p>
-    </div>
-    <div class="pc2">
-      <div class="pc2-card" aria-hidden="true"></div>
-      <div class="pc2-row pc2-head"><div class="pc2-k">구분</div><div class="pc2-o">다른 소금 제품</div><div class="pc2-n">테르마셀</div></div>
-      <div class="pc2-row"><div class="pc2-k"><svg viewBox="0 0 24 24"><path d="M5.5 10h13l-1.3 9.2a2 2 0 0 1-2 1.8H8.8a2 2 0 0 1-2-1.8z"/><path d="M4 10h16"/><path d="M8.5 14.5h7"/><path d="M13 10l4.5-6"/></svg>덜어 쓰기</div><div class="pc2-o"><span>젖은 손으로 떠 쓰다 보면 통 안이 질척해져요</span></div><div class="pc2-n"><div class="pc2-t"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#b8766c"/><path d="M7 12.4l3.3 3.3L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>한 포씩 밀봉, 통에 물이 들어갈 일이 없어요</span></div></div></div>
-      <div class="pc2-row"><div class="pc2-k"><svg viewBox="0 0 24 24"><path d="M5 8.5h14l-1.1 12H6.1z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg>챙기기</div><div class="pc2-o"><span>통째로 들고 가거나 작은 통에 직접 덜어 가요</span></div><div class="pc2-n"><div class="pc2-t"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#b8766c"/><path d="M7 12.4l3.3 3.3L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>오늘 쓸 한 포만 가방에</span></div></div></div>
-      <div class="pc2-row"><div class="pc2-k"><svg viewBox="0 0 24 24"><path d="M12 2.8s-2.6 2.8-2.6 4.5a2.6 2.6 0 0 0 5.2 0c0-1.7-2.6-4.5-2.6-4.5z"/><path d="M3 15.5c1.8-1.3 3.8-1.6 5.8-.6h3.7a1.6 1.6 0 0 1 0 3.2H9"/><path d="M12.6 18l5.2-2.6a1.6 1.6 0 0 1 1.9 2.5L16 21H6.5L3 19.5"/></svg>바르기</div><div class="pc2-o"><span>뻑뻑해서 물을 섞어야 펴 발려요</span></div><div class="pc2-n"><div class="pc2-t"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#b8766c"/><path d="M7 12.4l3.3 3.3L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>짜서 바로 펴 발리는 크림</span></div><span class="pc2-tag">처방 목표</span></div></div>
-      <div class="pc2-row"><div class="pc2-k"><svg viewBox="0 0 24 24"><path d="M8 3.5c-1.2 1.4 1.2 2.6 0 4s1.2 2.6 0 4"/><path d="M12 3.5c-1.2 1.4 1.2 2.6 0 4s1.2 2.6 0 4"/><path d="M16 3.5c-1.2 1.4 1.2 2.6 0 4s1.2 2.6 0 4"/><path d="M4 15.5h16"/><path d="M6.5 19h11"/></svg>사우나 안에서</div><div class="pc2-o"><span>열기에 금방 말라 소금이 다시 뭉쳐요</span></div><div class="pc2-n"><div class="pc2-t"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#b8766c"/><path d="M7 12.4l3.3 3.3L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>정제수·에탄올 없는 무수 베이스로, 열기 속에서도 바른 그대로</span></div><span class="pc2-tag">처방 목표</span></div></div>
-      <div class="pc2-row"><div class="pc2-k"><svg viewBox="0 0 24 24"><path d="M5 21V8.5a4 4 0 0 1 7.6-1.7"/><path d="M9 12a4 4 0 0 1 8 0z"/><path d="M10.5 15.5v.01M13 15.5v.01M15.5 15.5v.01M11.5 18.5v.01M14 18.5v.01M16.5 18.5v.01" stroke-width="2.2"/></svg>집 샤워</div><div class="pc2-o"><span>사우나가 아니면 따뜻한 느낌이 없어요</span></div><div class="pc2-n"><div class="pc2-t"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#b8766c"/><path d="M7 12.4l3.3 3.3L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>물기에 닿는 순간 올라오는 열감, 집 욕실에서도</span></div><span class="pc2-tag">처방 목표</span></div></div>
-      <div class="pc2-row"><div class="pc2-k"><svg viewBox="0 0 24 24"><path d="M12 3s6 6.4 6 11a6 6 0 0 1-12 0c0-4.6 6-11 6-11z"/><path d="M9.3 14.5a2.7 2.7 0 0 0 2.7 2.7"/></svg>헹군 뒤</div><div class="pc2-o"><span>당겨서 로션을 꼭 발라야 했어요</span></div><div class="pc2-n"><div class="pc2-t"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#b8766c"/><path d="M7 12.4l3.3 3.3L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>고함량 글리세린 베이스로 당김은 줄이고, 미끌거림은 남지 않게</span></div><span class="pc2-tag">처방 목표</span></div></div>
-      <div class="pc2-row"><div class="pc2-k"><svg viewBox="0 0 24 24"><path d="M19.5 4C10.5 4 5.5 8.6 5.5 14.6c0 1.9.4 3.6 1 5.2 8.4-.3 13-5.8 13-15.8z"/><path d="M4.5 21c2.7-4.6 5.7-7.7 9.5-10.4"/></svg>향</div><div class="pc2-o"><span>소금·흙 냄새가 호불호였어요</span></div><div class="pc2-n"><div class="pc2-t"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#b8766c"/><path d="M7 12.4l3.3 3.3L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>편백·유칼립투스의 은은한 나무 향</span></div></div></div>
-    </div>
-    <p class="pc2-note"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 10.5v6M12 7.4v.01" stroke-width="1.8" stroke-linecap="round"/></svg><span>소금 크림 사용 후기에서 반복된 불편을 정리한 내용입니다.<br>'처방 목표' 항목은 OEM 샘플 평가 후 확정되며, 결과에 따라 문구가 바뀔 수 있습니다.</span></p>
+    .ts-fixed {
+      --ink: #2B2522;
+      --muted: #9A928A;
+      --accent: #A8725E;
+      --serif: "Noto Serif KR", "Noto Serif CJK KR", "Batang", serif;
+      box-sizing: border-box;
+      max-width: 860px;
+      margin: auto;
+      padding: clamp(58px, 10vw, 96px) clamp(20px, 6vw, 56px) clamp(44px, 8vw, 76px);
+      background: #F7F4EF;
+      color: var(--ink);
+      font: 400 16px/1.7 "Noto Sans KR", "Noto Sans CJK KR", "Apple SD Gothic Neo", sans-serif;
+      letter-spacing: -.018em;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+      line-break: strict;
+    }
+    .ts-fixed :where(h1, h2, p, ol, dl, dd) { margin: 0; padding: 0; }
+    .ts-fixed header { text-align: center; margin-bottom: clamp(42px, 7vw, 66px); }
+    .ts-fixed .eyebrow, .ts-fixed dt {
+      font: 600 11px/1.6 "Noto Sans KR", Arial, sans-serif;
+      letter-spacing: .17em;
+      text-transform: uppercase;
+    }
+    .ts-fixed .eyebrow { color: var(--accent); letter-spacing: .29em; }
+    .ts-fixed h1 {
+      margin: 22px 0;
+      font: 500 clamp(22px, 6.4vw, 42px)/1.48 var(--serif);
+      letter-spacing: -.048em;
+      text-wrap: balance;
+    }
+    .ts-fixed .intro {
+      max-width: 38em;
+      margin: auto;
+      color: #6F6760;
+      font-size: clamp(15px, 2vw, 17px);
+      text-wrap: balance;
+    }
+    .ts-fixed ol { list-style: none; }
+    .ts-fixed li {
+      padding: clamp(30px, 5vw, 44px) 0;
+      border-top: 1px solid #DED8D0;
+    }
+    .ts-fixed h2 {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+      font-size: clamp(20px, 3vw, 24px);
+      font-weight: 500;
+      line-height: 1.5;
+      letter-spacing: -.035em;
+      margin-bottom: 19px;
+    }
+    .ts-fixed .num {
+      font: 500 16px/1 var(--serif);
+      font-variant-numeric: tabular-nums;
+      letter-spacing: .05em;
+      color: var(--muted);
+    }
+    .ts-fixed dl {
+      display: grid;
+      grid-template-columns: max-content minmax(0, 1fr);
+      align-items: baseline;
+      gap: 9px 28px;
+      color: var(--muted);
+    }
+    .ts-fixed dt:last-of-type { color: var(--accent); }
+    .ts-fixed dd:last-of-type {
+      color: var(--ink);
+      font-weight: 600;
+      font-size: clamp(17px, 2.3vw, 20px);
+      letter-spacing: -.03em;
+      text-wrap: pretty;
+    }
+    .ts-fixed footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 20px;
+      text-wrap: balance;
+    }
+    @media (max-width: 620px) {
+      .ts-fixed dl { grid-template-columns: minmax(0, 1fr); row-gap: 5px; }
+      .ts-fixed dt { font-size: 10.5px; }
+      .ts-fixed dt:last-of-type { margin-top: 12px; }
+      .ts-fixed dd { font-size: 15px; text-wrap: balance; }
+      .ts-fixed h2 { margin-bottom: 22px; }
+      .ts-fixed .intro { max-width: 22em; }
+      .ts-fixed footer { font-size: 12px; }
+    }
+      </style>
+    <header>
+      <p class="eyebrow" lang="en">WHAT WE FIXED</p>
+      <h1 id="ts-title">사우나 다니는 분들이<br>불편해하던 것, 이렇게 바꿨어요</h1>
+      <p class="intro">소금 크림을 써 본 분들의 후기에서 가장 자주 나온 불편을 하나씩 짚었습니다.</p>
+    </header>
+    <ol role="list">
+      <li>
+        <h2><span class="num">01</span> 덜어 쓰기</h2>
+        <dl>
+          <dt lang="en">BEFORE</dt>
+          <dd>젖은 손으로 떠 쓰다 보면 통 안이 질척해져요</dd>
+          <dt lang="en">THERMA SEL</dt>
+          <dd>한 포씩 밀봉, 통에 물이 들어갈 일이 없어요</dd>
+        </dl>
+      </li>
+      <li>
+        <h2><span class="num">02</span> 챙기기</h2>
+        <dl>
+          <dt lang="en">BEFORE</dt>
+          <dd>통째로 들고 가거나 작은 통에 직접 덜어 가요</dd>
+          <dt lang="en">THERMA SEL</dt>
+          <dd>오늘 쓸 한 포만 가방에</dd>
+        </dl>
+      </li>
+      <li>
+        <h2><span class="num">03</span> 바르기</h2>
+        <dl>
+          <dt lang="en">BEFORE</dt>
+          <dd>뻑뻑해서 물을 섞어야 펴 발려요</dd>
+          <dt lang="en">THERMA SEL</dt>
+          <dd>짜서 바로 펴 발리는 크림</dd>
+        </dl>
+      </li>
+      <li>
+        <h2><span class="num">04</span> 사우나 안에서</h2>
+        <dl>
+          <dt lang="en">BEFORE</dt>
+          <dd>열기에 금방 말라 소금이 다시 뭉쳐요</dd>
+          <dt lang="en">THERMA SEL</dt>
+          <dd>정제수·에탄올 없는 무수 베이스로, 열기 속에서도 바른 그대로</dd>
+        </dl>
+      </li>
+      <li>
+        <h2><span class="num">05</span> 집 샤워</h2>
+        <dl>
+          <dt lang="en">BEFORE</dt>
+          <dd>사우나가 아니면 따뜻한 느낌이 없어요</dd>
+          <dt lang="en">THERMA SEL</dt>
+          <dd>물기에 닿는 순간 올라오는 열감, 집 욕실에서도</dd>
+        </dl>
+      </li>
+      <li>
+        <h2><span class="num">06</span> 헹군 뒤</h2>
+        <dl>
+          <dt lang="en">BEFORE</dt>
+          <dd>당겨서 로션을 꼭 발라야 했어요</dd>
+          <dt lang="en">THERMA SEL</dt>
+          <dd>고함량 글리세린 베이스로 당김은 줄이고, 미끌거림은 남지 않게</dd>
+        </dl>
+      </li>
+      <li>
+        <h2><span class="num">07</span> 향</h2>
+        <dl>
+          <dt lang="en">BEFORE</dt>
+          <dd>소금·흙 냄새가 호불호였어요</dd>
+          <dt lang="en">THERMA SEL</dt>
+          <dd>편백·유칼립투스의 은은한 나무 향</dd>
+        </dl>
+      </li>
+    </ol>
+    <footer>소금 크림 사용 후기에서 반복된 불편을 정리한 내용입니다.</footer>
   </section><hr class="rule">
 
   <section class="sec-tight">
