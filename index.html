@@ -884,9 +884,5 @@ details[open] summary{color:var(--ink);}
 </div>
 <script>(function(){var vs=[].slice.call(document.querySelectorAll('video.anim[data-src]'));function go(v){if(!v.getAttribute('src')){v.src=v.dataset.src;}var p=v.play();if(p&&p.catch)p.catch(function(){});}if(!('IntersectionObserver' in window)){vs.forEach(go);return;}var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){go(v);}else if(v.getAttribute('src')){v.pause();}});},{rootMargin:'300px 0px'});vs.forEach(function(v){io.observe(v);});})();</script>
 
-<!-- review number badges (?num=0 to hide) -->
-<script>(function(){if(/[?&]num=0/.test(location.search))return;var L=document.createElement('div');L.style.cssText='position:absolute;left:0;top:0;width:0;height:0;z-index:9999;pointer-events:none';document.addEventListener('DOMContentLoaded',function(){document.body.appendChild(L);draw();});
-function draw(){var els=[].slice.call(document.querySelectorAll('img,video')).filter(function(e){var r=e.getBoundingClientRect();return r.width>=70&&r.height>=50&&getComputedStyle(e).visibility!=='hidden'&&!e.closest('.brandbar')});L.innerHTML='';els.forEach(function(e,i){var r=e.getBoundingClientRect();var b=document.createElement('div');b.textContent=i+1;b.style.cssText='position:absolute;left:'+(r.left+scrollX+8)+'px;top:'+(r.top+scrollY+8)+'px;min-width:30px;height:30px;padding:0 6px;box-sizing:border-box;border-radius:15px;background:#e5292b;color:#fff;font:800 16px/30px Arial,sans-serif;text-align:center;box-shadow:0 2px 6px rgba(0,0,0,.35)';L.appendChild(b);});}
-addEventListener('load',draw);addEventListener('resize',draw);setInterval(draw,1500);})();</script>
 </body>
 </html>
